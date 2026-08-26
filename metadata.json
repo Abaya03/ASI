@@ -1,0 +1,8 @@
+{
+  "name": "نظام المحاسب المتكامل",
+  "description": "نظام محاسبي متطور مخصص للسوق الموريتانية مع دعم الأوقية (MRU / MRO)، بنكيلي، السداد، دفتر الكريدي، وفواتير مهنية وشاشة فتح تسجيل دخول عصرية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
